@@ -18,3 +18,12 @@ torch = { index = "pytorch-cu132" }
 name = "pytorch-cu132"
 url = "https://download.pytorch.org/whl/cu132"
 explicit = true
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "mlflow>=3.19.0",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+]
